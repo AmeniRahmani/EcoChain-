@@ -1,0 +1,22 @@
+{
+  "name": "ecochain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DApp de récompense du recyclage - projet académique en binôme",
+  "scripts": {
+    "compile": "truffle compile",
+    "migrate": "truffle migrate --reset --network development",
+    "test": "truffle test --network development",
+    "setup": "truffle compile && truffle migrate --reset --network development",
+    "start": "lite-server",
+    "dev": "concurrently \"npm:start\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "lite-server": "^2.6.1",
+    "truffle": "5.11.5"
+  },
+  "dependencies": {
+    "web3": "1.10.4"
+  }
+}

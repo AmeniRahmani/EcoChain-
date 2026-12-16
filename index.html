@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EcoChain | Récompense du recyclage</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">♻ EcoChain</div>
+    <button id="connectButton" class="button">Connecter MetaMask</button>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">RECYCLER • GAGNER • AGIR</p>
+      <h1>Chaque geste compte.</h1>
+      <p>Transformez vos déchets recyclés en points et participez à un avenir plus durable.</p>
+      <p id="walletStatus" class="muted">Wallet non connecté</p>
+    </section>
+
+    <section class="grid">
+      <article class="panel">
+        <h2>Mon espace utilisateur</h2>
+        <p class="muted">Inscrivez votre adresse sur EcoChain pour commencer.</p>
+        <button id="registerButton" class="button" disabled>S'inscrire</button>
+        <div class="balance">
+          <span>Mon solde</span>
+          <strong><span id="balance">—</span> points</strong>
+        </div>
+        <div class="redeem">
+          <label for="redeemAmount">Points à échanger</label>
+          <input id="redeemAmount" type="number" min="1" placeholder="Ex. 5">
+          <button id="redeemButton" class="button secondary" disabled>Échanger les points</button>
+        </div>
+      </article>
+
+      <article class="panel">
+        <h2>Espace responsable</h2>
+        <p class="muted">Seul un centre autorisé peut enregistrer une opération.</p>
+        <label>Adresse du bénéficiaire</label>
+        <input id="beneficiary" placeholder="0x...">
+        <div class="two">
+          <div>
+            <label>Type de déchet</label>
+            <select id="wasteType">
+              <option value="0">Plastique — 10 pts/kg</option>
+              <option value="1">Papier — 5 pts/kg</option>
+              <option value="2">Verre — 8 pts/kg</option>
+              <option value="3">Métal — 15 pts/kg</option>
+            </select>
+          </div>
+          <div>
+            <label>Poids (grammes)</label>
+            <input id="weight" type="number" min="1" placeholder="2000">
+          </div>
+        </div>
+        <label>Qualité</label>
+        <select id="quality">
+          <option value="0">Bonne — 100%</option>
+          <option value="1">Moyenne — 50%</option>
+          <option value="2">Mauvaise — 0%</option>
+        </select>
+        <button id="recordButton" class="button" disabled>Enregistrer le recyclage</button>
+      </article>
+    </section>
+
+    <section class="panel history-panel">
+      <div class="history-heading">
+        <div><h2>Historique de recyclage</h2><p class="muted">Opérations liées au wallet connecté.</p></div>
+        <button id="refreshButton" class="button secondary" disabled>Actualiser</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Déchet</th><th>Poids</th><th>Qualité</th><th>Points</th><th>Date</th></tr></thead>
+          <tbody id="historyBody"><tr><td colspan="5" class="muted">Connectez votre wallet pour voir l'historique.</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+    <p id="message" role="status" class="message"></p>
+    <p class="footnote">Prototype académique sur blockchain locale Ganache. Les points sont des unités internes, pas une cryptomonnaie.</p>
+  </main>
+  <script src="node_modules/web3/dist/web3.min.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

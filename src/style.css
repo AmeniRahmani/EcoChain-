@@ -1,0 +1,35 @@
+:root { font-family: Inter, Segoe UI, Arial, sans-serif; color: #17352b; background: #f2f7f3; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.topbar { display:flex; justify-content:space-between; align-items:center; padding:18px max(5vw,20px); background:#fff; border-bottom:1px solid #e1ebe4; }
+.brand { font-size:22px; font-weight:800; color:#16734e; }
+.container { max-width:1100px; margin:34px auto; padding:0 20px; }
+.hero { padding:38px; border-radius:22px; color:white; background:linear-gradient(120deg,#145b43,#29976a); margin-bottom:22px; }
+.hero h1 { font-size:clamp(32px,5vw,48px); margin:8px 0; }
+.hero p { max-width:650px; line-height:1.6; }
+.eyebrow { letter-spacing:2px; font-size:12px; font-weight:700; }
+.muted { color:#74877d; font-size:14px; }
+.hero .muted { color:#d6eee2; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.panel { background:#fff; border:1px solid #e2ebe5; border-radius:18px; padding:24px; box-shadow:0 8px 24px #17352b0a; }
+h2 { margin:0 0 8px; font-size:21px; }
+label { display:block; font-size:13px; font-weight:650; margin:15px 0 7px; }
+input, select { width:100%; border:1px solid #d6e2da; border-radius:9px; padding:11px 12px; font:inherit; background:#fff; color:#17352b; }
+.button { border:0; background:#18764f; color:white; border-radius:9px; padding:11px 16px; font-weight:700; cursor:pointer; margin-top:14px; }
+.button:hover { background:#105e3d; }
+.button:disabled { opacity:.45; cursor:not-allowed; }
+.secondary { background:#e8f3ec; color:#176445; }
+.secondary:hover { background:#d8ebdf; }
+.balance { background:#f0f8f3; border-radius:12px; padding:17px; margin-top:20px; display:flex; justify-content:space-between; align-items:center; }
+.balance strong { color:#16734e; font-size:20px; }
+.redeem { margin-top:14px; }
+.two { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.history-panel { margin-top:20px; }
+.history-heading { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.table-wrap { overflow-x:auto; margin-top:15px; }
+table { width:100%; border-collapse:collapse; font-size:14px; }
+th,td { padding:13px 10px; border-bottom:1px solid #edf1ee; text-align:left; white-space:nowrap; }
+th { color:#688074; font-size:12px; text-transform:uppercase; }
+.message { min-height:24px; color:#176445; font-weight:600; }
+.footnote { color:#829188; font-size:12px; text-align:center; margin:25px 0; }
+@media(max-width:760px) { .grid { grid-template-columns:1fr; } .hero { padding:26px; } .history-heading { align-items:flex-start; flex-direction:column; } }
